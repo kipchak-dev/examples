@@ -18,7 +18,7 @@ services:
       - qdrant
       - nats
     environment:
-      DEBUG: "true" # Any value equals true. To turn off debug mode, comment or delete this env var.
+      DEBUG: "true" # Debug mode, for local development. "false", or no DEBUG at all, turns it off.
       COUCHDB_HOST: "http://couchdb"
       COUCHDB_PORT: "5984"
       DB_USER: "api"
